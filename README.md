@@ -1,6 +1,8 @@
 # Theist
 An agent editor for the [Creatures game series](https://creatures.wiki/).
 
+**UPDATE 16 DEC 2026: Moved to [https://codeberg.org/sgthebee/theist](https://codeberg.org/sgthebee/theist)**
+
 ## Libraries
 * [Tauri](https://tauri.app/)
 * [Mono Icons](https://icons.mono.company/)
